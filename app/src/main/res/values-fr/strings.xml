@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ClubConnect</string>
+    <string name="welcome_admin">Bienvenue, Administrateur !</string>
+    <string name="manage_events">Gérer les événements</string>
+    <string name="manage_registrations">Gérer les inscriptions</string>
+    <string name="manage_attendance">Gérer les présences</string>
+    <string name="logout">Déconnexion</string>
+</resources>
